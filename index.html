@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>xyz Café — Premium</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="cafe.js">
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome (icons) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+        integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css" />
+
+    <!-- Meta for theme color -->
+    <meta name="theme-color" content="#1d1b1f" />
+</head>
+
+<body>
+
+    <!-- NAV -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="#home">
+                <img src="https://images.unsplash.com/photo-1517686469429-8a0b0d4b6d49?auto=format&fit=crop&w=80&q=60"
+                    alt="logo" />
+                <div>
+                    <h1>xyz Café</h1>
+                    <p class="tag">Artisan Coffee & Fine Bakes</p>
+                </div>
+            </a>
+
+            <nav class="nav">
+                <button class="nav-toggle" id="navToggle" aria-label="Open menu">
+                    <span></span><span></span><span></span>
+                </button>
+
+                <ul class="nav-list" id="navList">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#reserve">Reserve</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h2>Where every cup is a masterpiece</h2>
+                <p>Handcrafted espresso, freshly baked pastries, and cozy vibes — welcome to La Belle Café.</p>
+                <div class="hero-cta">
+                    <a class="btn primary" href="#menu">Explore Menu</a>
+                    <a class="btn ghost" href="#reserve">Book a Table</a>
+                </div>
+            </div>
+
+            <div class="hero-card">
+                <div class="card-media">
+                    <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=80"
+                        alt="coffee cup" />
+                </div>
+                <div class="card-info">
+                    <h3>Signature Latte</h3>
+                    <p>Velvety microfoam, single-origin espresso, and a hint of vanilla.</p>
+                    <div class="price">₹179</div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- FULL SCREEN VIDEO SECTION -->
+    <section class="video-section">
+        <video class="bg-video" autoplay muted loop playsinline>
+            <source src="PixVerse_V5-fast_Image_Text_360P_create_a_cine.mp4" type="video/mp4">
+        </video>
+
+        <div class="video-overlay"></div>
+
+        <div class="video-content">
+            <h2>Experience The Taste of Luxury</h2>
+            <p>Where every sip feels special.</p>
+            <a href="#menu" class="video-btn">Explore Menu</a>
+        </div>
+    </section>
+
+
+    <!-- MENU -->
+    <section id="menu" class="section container">
+        <div class="section-header">
+            <h3>Our Menu</h3>
+            <p>Curated drinks & patisserie — seasonal, premium, and delicious.</p>
+        </div>
+
+        <div class="menu-grid">
+            <!-- Menu item -->
+            <article class="menu-item">
+                <img src="https://images.unsplash.com/photo-1506084868230-bb9d95c24759?auto=format&fit=crop&w=600&q=70"
+                    alt="espresso" />
+                <div class="item-info">
+                    <h4>Classic Espresso</h4>
+                    <p>Rich. Intense. Pure coffee joy.</p>
+                    <span class="item-price">₹99</span>
+                </div>
+            </article>
+
+            <article class="menu-item">
+                <img src="https://images.unsplash.com/photo-1521305916504-4a1121188589?auto=format&fit=crop&w=600&q=70"
+                    alt="croissant" />
+                <div class="item-info">
+                    <h4>Buttery Croissant</h4>
+                    <p>Flaky layers, baked daily.</p>
+                    <span class="item-price">₹120</span>
+                </div>
+            </article>
+
+            <article class="menu-item">
+                <img src="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?auto=format&fit=crop&w=600&q=70"
+                    alt="cold brew" />
+                <div class="item-info">
+                    <h4>Cold Brew</h4>
+                    <p>Slow-steeped for silky notes.</p>
+                    <span class="item-price">₹149</span>
+                </div>
+            </article>
+
+            <article class="menu-item">
+                <img src="cake.jpg"
+                    alt="cheesecake" />
+                <div class="item-info">
+                    <h4>Classic Cheesecake</h4>
+                    <p>Light, creamy — a perfect finish.</p>
+                    <span class="item-price">₹199</span>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section about">
+        <div class="container about-inner">
+            <div class="about-text">
+                <h3>About xyz Café</h3>
+                <p>Started by passionate baristas, La Belle celebrates craft coffee and warm hospitality. We source
+                    ethically, roast carefully, and bake fresh daily.</p>
+                <ul class="features">
+                    <li><i class="fa-solid fa-seedling"></i> Ethically Sourced Beans</li>
+                    <li><i class="fa-solid fa-bread-slice"></i> Artisan Bakery</li>
+                    <li><i class="fa-solid fa-wifi"></i> Fast Wi-Fi & Comfortable Seating</li>
+                </ul>
+            </div>
+
+            <div class="about-media">
+                <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80"
+                    alt="interior cafe">
+            </div>
+        </div>
+    </section>
+
+    <!-- RESERVATION -->
+    <section id="reserve" class="section container reserve">
+        <div class="reserve-inner">
+            <div class="reserve-info">
+                <h3>Reserve a Table</h3>
+                <p>Quick booking — we’ll hold your favorite corner.</p>
+            </div>
+
+            <form id="reserveForm" class="reserve-form" autocomplete="off">
+                <div class="row">
+                    <input type="text" id="name" name="name" placeholder="Your name" required />
+                    <input type="tel" id="phone" name="phone" placeholder="Phone (10 digits)" pattern="[0-9]{10}" />
+                </div>
+
+                <div class="row">
+                    <input type="date" id="date" name="date" required />
+                    <input type="time" id="time" name="time" required />
+                </div>
+
+                <div class="row">
+                    <select id="people" name="people" required>
+                        <option value="">Party size</option>
+                        <option>1</option>
+                        <option>2</option>
+                        <option>3</option>
+                        <option>4</option>
+                        <option>5</option>
+                        <option>6+</option>
+                    </select>
+
+                    <button type="submit" class="btn primary">Reserve</button>
+                </div>
+
+                <p id="reserveMessage" class="reserve-message" aria-live="polite"></p>
+            </form>
+        </div>
+    </section>
+    <!-- THEME TOGGLE -->
+    <button id="themeToggle" class="theme-toggle">🌙</button>
+
+    <!-- REVIEWS SECTION -->
+    <section id="reviews" class="section reviews container">
+        <div class="section-header">
+            <h3>Customer Reviews</h3>
+            <p>Real stories from people who love our Café</p>
+        </div>
+
+        <!-- Stars Floating -->
+        <div class="floating-stars"></div>
+
+        <div class="reviews-slider">
+            <button class="review-btn" id="prevReview"><i class="fa-solid fa-chevron-left"></i></button>
+
+            <div class="review-card tilt" id="reviewCard">
+                <img id="reviewImg" class="review-img" />
+                <h4 id="reviewName"></h4>
+                <p id="reviewText"></p>
+                <div id="reviewStars" class="review-stars"></div>
+            </div>
+
+            <button class="review-btn" id="nextReview"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+
+        <!-- USER SUBMIT REVIEW FORM -->
+        <div class="review-form">
+            <h3>Write a Review</h3>
+            <input type="text" id="userName" placeholder="Your Name" required>
+            <textarea id="userReview" placeholder="Your Review..." required></textarea>
+            <select id="userStars">
+                <option value="5">★★★★★</option>
+                <option value="4">★★★★☆</option>
+                <option value="3">★★★☆☆</option>
+                <option value="2">★★☆☆☆</option>
+                <option value="1">★☆☆☆☆</option>
+            </select>
+            <button id="submitReview">Submit Review</button>
+        </div>
+    </section>
+
+
+    <!-- CONTACT / FOOTER -->
+    <footer id="contact" class="site-footer">
+        <div class="container footer-inner">
+            <div class="footer-col">
+                <h4>Visit Us</h4>
+                <p>12 mandi house,india</p>
+                <p><i class="fa-solid fa-phone"></i> +91 98765 43210</p>
+                <p><i class="fa-solid fa-clock"></i> Mon–Sun: 8:00 — 22:00</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Follow</h4>
+                <div class="socials">
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+                </div>
+                <p class="small">© <span id="year"></span> xyz Café — All rights reserved.</p>
+            </div>
+
+            <div class="footer-col map">
+                <h4>Find Us</h4>
+                <iframe title="map"
+                    src="https://maps.google.com/maps?q=Delhi%20India&t=&z=13&ie=UTF8&iwloc=&output=embed"
+                    loading="lazy"></iframe>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+
+</html>
