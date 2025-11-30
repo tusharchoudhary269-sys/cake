@@ -342,3 +342,47 @@ body{ background: var(--bg); color: var(--text); }
   background: #fff;
   color: #000;
 }
+@media (max-width: 768px) {
+  /* Text size adjust */
+  h1, h2, h3 {
+    font-size: 1.4rem;
+  }
+
+  /* Section padding reduce */
+  section {
+    padding: 40px 20px;
+  }
+
+  /* Menu cards stacking */
+  .menu-container {
+    grid-template-columns: 1fr;
+  }
+
+  /* Reserve table form */
+  .reservation-form {
+    width: 100%;
+    padding: 15px;
+  }
+
+  /* Hero video full fit */
+  .hero {
+    height: 70vh;
+  }
+}
+.hero video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+@media (max-width: 768px) {
+  .reservation-form input,
+  .reservation-form button {
+    width: 100%;
+  }
+}
